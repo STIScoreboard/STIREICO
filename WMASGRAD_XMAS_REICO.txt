@@ -2,7 +2,7 @@
 <!--NSI Web Service v8.19.8.0-->
 <message:StructureSpecificData xmlns:ss="http://www.sdmx.org/resources/sdmxml/schemas/v3_0/data/structurespecific" xmlns:footer="http://www.sdmx.org/resources/sdmxml/schemas/v3_0/message/footer" xmlns:ns1="urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=OECD.STI.STP:DSD_RDTAX(1.1):compact" xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v3_0/message" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v3_0/common" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace">
   <message:Header>
-    <message:ID>5CD0E9A9-A934-48EA-9CB3-E4E654143F45</message:ID>
+    <message:ID>45CAC347-8B16-4FE8-BB53-272BA9A9C58D</message:ID>
     <message:Test>false</message:Test>
     <message:Sender id="Disseminate_Final_DMZ" />
     <message:DataSetID>DSD_RDTAX</message:DataSetID>
@@ -19,7 +19,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="54.4" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="56.93" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="56.97" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="56.97" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="55.94" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="55.94" />
     </ns1:Series>
     <ns1:Series REF_AREA="AUT">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="53.15" />
@@ -31,7 +32,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="54.78" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="55.03" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="55.86" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="55.86" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="55.77" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="55.77" />
     </ns1:Series>
     <ns1:Series REF_AREA="BEL">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="55.29" />
@@ -43,7 +45,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="57.79" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="57.83" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="57.63" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="57.63" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="58.24" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="58.24" />
     </ns1:Series>
     <ns1:Series REF_AREA="BGR">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="63.59" />
@@ -55,19 +58,21 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="64.25" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="64.25" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="66.28" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="66.28" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="66.17" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="66.17" />
     </ns1:Series>
     <ns1:Series REF_AREA="BRA">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="55.9" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="55.22" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="55.75" />
       <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="55.81" />
-      <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="55.19" />
+      <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="55.87" />
       <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="56.1" />
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="56.81" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="57.26" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="58.15" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="58.15" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="58.04" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="58.04" />
     </ns1:Series>
     <ns1:Series REF_AREA="CAN">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="55.63" />
@@ -77,13 +82,14 @@
       <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="56.44" />
       <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="56.44" />
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="56.61" />
-      <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="57.82" />
+      <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="57.81" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="59.81" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="59.81" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="57.15" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="57.15" />
     </ns1:Series>
     <ns1:Series REF_AREA="CHE">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="49.28" />
-      <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="50.61" />
+      <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="50.47" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="49.08" />
       <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="48.65" />
       <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="50.22" />
@@ -91,7 +97,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="49.99" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="51.93" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="51.46" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="51.46" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="51.6" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="51.6" />
     </ns1:Series>
     <ns1:Series REF_AREA="CHL">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="55.55" />
@@ -103,7 +110,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="58.21" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="57.82" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="57.55" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="57.55" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="58.16" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="58.16" />
     </ns1:Series>
     <ns1:Series REF_AREA="COL">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="56.58" />
@@ -115,7 +123,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="56.54" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="58.04" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="57.43" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="57.43" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="57.28" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="57.28" />
     </ns1:Series>
     <ns1:Series REF_AREA="CRI">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="58.47" />
@@ -127,7 +136,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="55.51" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="54.87" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="52.64" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="52.64" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="58.7" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="58.7" />
     </ns1:Series>
     <ns1:Series REF_AREA="CZE">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="58.7" />
@@ -139,7 +149,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="59.71" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="60.41" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="59.69" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="59.69" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="59.75" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="59.75" />
     </ns1:Series>
     <ns1:Series REF_AREA="DEU">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="53.81" />
@@ -151,7 +162,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="54.81" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="54.58" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="55.02" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="55.02" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="55.25" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="55.25" />
     </ns1:Series>
     <ns1:Series REF_AREA="DNK">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="56.47" />
@@ -163,7 +175,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="56.28" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="56.35" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="55.89" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="55.89" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="56.9" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="56.9" />
     </ns1:Series>
     <ns1:Series REF_AREA="ESP">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="55.67" />
@@ -175,31 +188,34 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="59.95" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="58.66" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="61.05" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="61.05" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="60.16" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="60.16" />
     </ns1:Series>
     <ns1:Series REF_AREA="EST">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="65.28" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="63.25" />
-      <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="62.5" />
+      <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="62.52" />
       <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="61.19" />
       <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="63.65" />
       <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="63.96" />
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="63.54" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="64.58" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="67.37" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="67.37" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="66.27" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="66.27" />
     </ns1:Series>
     <ns1:Series REF_AREA="EU27_2020">
-      <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="59.69" />
+      <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="59.63" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="59.32" />
-      <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="59.44" />
-      <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="59.86" />
-      <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="59.95" />
-      <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="60.08" />
-      <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="60.31" />
-      <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="60.63" />
-      <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="60.96" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="60.96" />
+      <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="59.25" />
+      <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="59.46" />
+      <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="59.59" />
+      <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="59.72" />
+      <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="59.94" />
+      <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="60.29" />
+      <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="60.68" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="60.66" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="60.66" />
     </ns1:Series>
     <ns1:Series REF_AREA="FIN">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="60.16" />
@@ -211,11 +227,21 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="61.61" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="61.83" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="61.93" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="61.93" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="62.26" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="62.26" />
     </ns1:Series>
     <ns1:Series REF_AREA="FRA">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="54.7" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="54.78" />
+      <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="55.23" />
+      <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="55.16" />
+      <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="54.71" />
+      <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="54.67" />
+      <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="54.89" />
+      <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="55.48" />
+      <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="55.74" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="56.09" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="56.09" />
     </ns1:Series>
     <ns1:Series REF_AREA="GBR">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="58.38" />
@@ -227,7 +253,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="61.08" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="58.46" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="57.44" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="57.44" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="57.21" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="57.21" />
     </ns1:Series>
     <ns1:Series REF_AREA="GRC">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="60.08" />
@@ -239,17 +266,21 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="63.3" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="64.03" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="65.43" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="65.43" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="64.43" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="64.43" />
     </ns1:Series>
     <ns1:Series REF_AREA="HRV">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="61.68" />
+      <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="61.97" />
+      <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="61.84" />
       <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="61.99" />
       <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="62.51" />
       <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="62.54" />
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="62.54" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="62.38" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="63.36" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="63.36" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="63.83" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="63.83" />
     </ns1:Series>
     <ns1:Series REF_AREA="HUN">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="58.29" />
@@ -261,7 +292,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="57.15" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="57.24" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="58.61" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="58.61" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="57.78" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="57.78" />
     </ns1:Series>
     <ns1:Series REF_AREA="IRL">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="54.77" />
@@ -272,8 +304,9 @@
       <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="55.89" />
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="57.17" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="58.33" />
-      <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="57.04" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="57.04" />
+      <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="58.79" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="58.19" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="58.19" />
     </ns1:Series>
     <ns1:Series REF_AREA="ISL">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="66.94" />
@@ -285,7 +318,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="69.99" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="70.68" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="71.85" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="71.85" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="70.6" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="70.6" />
     </ns1:Series>
     <ns1:Series REF_AREA="ISR">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="61.21" />
@@ -297,7 +331,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="63.25" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="64.07" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="65.77" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="65.77" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="67.09" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="67.09" />
     </ns1:Series>
     <ns1:Series REF_AREA="ITA">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="59.41" />
@@ -309,7 +344,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="57.71" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="58.35" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="58.58" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="58.58" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="58.96" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="58.96" />
     </ns1:Series>
     <ns1:Series REF_AREA="JPN">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="33.07" />
@@ -321,7 +357,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="35.22" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="35.67" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="35.46" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="35.46" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="35.45" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="35.45" />
     </ns1:Series>
     <ns1:Series REF_AREA="KOR">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="50.36" />
@@ -333,7 +370,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="53.55" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="54.2" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="54.5" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="54.5" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="55.59" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="55.59" />
     </ns1:Series>
     <ns1:Series REF_AREA="LTU">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="66.29" />
@@ -345,7 +383,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="65.78" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="66.13" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="66.05" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="66.05" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="66.27" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="66.27" />
     </ns1:Series>
     <ns1:Series REF_AREA="LUX">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="52.65" />
@@ -357,7 +396,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="51.61" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="49.84" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="47.14" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="47.14" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="50.45" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="50.45" />
     </ns1:Series>
     <ns1:Series REF_AREA="LVA">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="68.99" />
@@ -369,7 +409,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="63.68" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="65.9" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="67.2" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="67.2" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="63.85" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="63.85" />
     </ns1:Series>
     <ns1:Series REF_AREA="MEX">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="54.63" />
@@ -381,7 +422,21 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="57.93" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="57.7" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="59.44" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="59.44" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="59.07" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="59.07" />
+    </ns1:Series>
+    <ns1:Series REF_AREA="NLD">
+      <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="57.32" />
+      <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="56.8" />
+      <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="56.36" />
+      <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="57.13" />
+      <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="56.04" />
+      <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="56.5" />
+      <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="56.68" />
+      <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="57.23" />
+      <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="57.53" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="57.51" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="57.51" />
     </ns1:Series>
     <ns1:Series REF_AREA="NOR">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="56.15" />
@@ -393,7 +448,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="57.71" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="58.62" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="58.62" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="58.62" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="60.1" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="60.1" />
     </ns1:Series>
     <ns1:Series REF_AREA="NZL">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="56.99" />
@@ -405,19 +461,26 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="59.02" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="61.42" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="62.0" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="62.0" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="58.72" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="58.72" />
     </ns1:Series>
     <ns1:Series REF_AREA="OECD">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="57.26" />
-      <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="57.29" />
-      <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="57.31" />
-      <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="57.64" />
-      <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="58.0" />
-      <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="58.03" />
-      <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="58.27" />
-      <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="58.72" />
-      <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="59.02" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="59.02" />
+      <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="57.28" />
+      <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="57.23" />
+      <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="57.55" />
+      <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="57.87" />
+      <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="57.9" />
+      <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="58.14" />
+      <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="58.6" />
+      <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="58.94" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="59.01" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="59.01" />
+    </ns1:Series>
+    <ns1:Series REF_AREA="PER">
+      <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="59.09" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="59.73" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="59.73" />
     </ns1:Series>
     <ns1:Series REF_AREA="POL">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="67.69" />
@@ -429,7 +492,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="66.67" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="67.31" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="67.85" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="67.85" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="66.95" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="66.95" />
     </ns1:Series>
     <ns1:Series REF_AREA="PRT">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="59.92" />
@@ -441,9 +505,11 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="59.83" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="59.33" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="60.16" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="60.16" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="60.19" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="60.19" />
     </ns1:Series>
     <ns1:Series REF_AREA="ROU">
+      <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="60.74" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="60.75" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="62.33" />
       <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="60.79" />
@@ -452,7 +518,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="63.47" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="63.92" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="62.77" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="62.77" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="62.43" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="62.43" />
     </ns1:Series>
     <ns1:Series REF_AREA="SVK">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="62.93" />
@@ -464,7 +531,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="61.39" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="62.04" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="61.87" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="61.87" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="60.57" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="60.57" />
     </ns1:Series>
     <ns1:Series REF_AREA="SVN">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="66.0" />
@@ -476,7 +544,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="64.37" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="65.31" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="63.99" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="63.99" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="66.19" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="66.19" />
     </ns1:Series>
     <ns1:Series REF_AREA="SWE">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="57.28" />
@@ -488,7 +557,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="59.63" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="60.84" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="61.29" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="61.29" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="62.12" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="62.12" />
     </ns1:Series>
     <ns1:Series REF_AREA="TUR">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="45.3" />
@@ -500,7 +570,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="50.49" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="49.56" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="52.78" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="52.78" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="54.55" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="54.55" />
     </ns1:Series>
     <ns1:Series REF_AREA="USA">
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="58.78" />
@@ -512,7 +583,8 @@
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="61.43" />
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="62.28" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="61.22" />
-      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="61.22" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="61.0" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="61.0" />
     </ns1:Series>
   </ns1:DataSet>
 </message:StructureSpecificData>

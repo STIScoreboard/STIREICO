@@ -2,14 +2,31 @@
 <!--NSI Web Service v8.19.8.0-->
 <message:StructureSpecificData xmlns:ss="http://www.sdmx.org/resources/sdmxml/schemas/v3_0/data/structurespecific" xmlns:footer="http://www.sdmx.org/resources/sdmxml/schemas/v3_0/message/footer" xmlns:ns1="urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=OECD.STI.STP:DSD_RDTAX(1.1):compact" xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v3_0/message" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v3_0/common" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace">
   <message:Header>
-    <message:ID>5E1BBC34-CE37-4677-9260-F278C4656C25</message:ID>
+    <message:ID>747283A7-C293-4400-BCB0-7DEFB57DF4EB</message:ID>
     <message:Test>false</message:Test>
     <message:Sender id="Disseminate_Final_DMZ" />
     <message:DataSetID>DSD_RDTAX</message:DataSetID>
     <message:DataSetAction>Information</message:DataSetAction>
   </message:Header>
   <ns1:DataSet action="Information">
+    <ns1:Series REF_AREA="ARG">
+      <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="51.01" />
+      <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="51.5" />
+      <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="50.89" />
+      <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="50.56" />
+      <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="51.21" />
+      <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="51.04" />
+      <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="51.46" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="51.46" />
+    </ns1:Series>
     <ns1:Series REF_AREA="AUT">
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="28.21" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="29.53" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="29.45" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="29.7" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="31.07" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="30.58" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="30.52" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="30.18" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="30.6" />
       <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="30.73" />
@@ -18,6 +35,17 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="32.02" />
     </ns1:Series>
     <ns1:Series REF_AREA="BEL">
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="31.78" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="32.21" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="32.65" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="33.25" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="33.31" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="33.38" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="35.44" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="35.71" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="36.42" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="36.27" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="35.53" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="36.36" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="35.98" />
       <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="34.83" />
@@ -26,6 +54,21 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="36.81" />
     </ns1:Series>
     <ns1:Series REF_AREA="BGR">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="52.85" />
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="52.17" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="53.22" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="52.61" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="51.8" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="51.34" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="50.22" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="50.81" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="50.28" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="51.19" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="51.75" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="52.06" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="51.72" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="51.46" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="50.08" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="47.88" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="47.72" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="48.14" />
@@ -38,6 +81,10 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="49.67" />
     </ns1:Series>
     <ns1:Series REF_AREA="CHE">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="27.71" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="31.04" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="31.61" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="34.92" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="34.0" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="36.19" />
       <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="35.86" />
@@ -46,6 +93,14 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="36.15" />
     </ns1:Series>
     <ns1:Series REF_AREA="CHL">
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="30.15" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="30.53" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="37.23" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="37.63" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="36.71" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="35.95" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="40.03" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="38.06" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="39.0" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="37.95" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="39.72" />
@@ -56,7 +111,27 @@
       <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="38.67" />
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="38.67" />
     </ns1:Series>
+    <ns1:Series REF_AREA="CHN">
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="24.78" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="25.25" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="25.32" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="24.99" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="24.91" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="24.42" />
+      <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="26.56" />
+      <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="26.5" />
+      <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="26.72" />
+      <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="26.79" />
+      <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="26.0" />
+      <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="26.27" />
+      <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="25.92" />
+      <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="26.03" />
+      <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="25.95" />
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="26.36" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="26.36" />
+    </ns1:Series>
     <ns1:Series REF_AREA="CRI">
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="38.77" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="38.9" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="39.87" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="40.78" />
@@ -69,6 +144,21 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="43.09" />
     </ns1:Series>
     <ns1:Series REF_AREA="CZE">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="36.11" />
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="36.63" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="36.22" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="35.15" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="34.62" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="34.97" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="33.82" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="33.99" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="33.18" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="33.35" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="32.63" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="32.49" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="31.7" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="32.25" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="30.94" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="31.08" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="30.31" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="30.24" />
@@ -81,6 +171,12 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="31.25" />
     </ns1:Series>
     <ns1:Series REF_AREA="DEU">
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="28.15" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="29.17" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="29.93" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="30.79" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="31.42" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="32.29" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="32.0" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="31.8" />
       <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="31.71" />
@@ -89,6 +185,16 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="32.37" />
     </ns1:Series>
     <ns1:Series REF_AREA="DNK">
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="35.8" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="36.53" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="37.92" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="37.94" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="35.69" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="35.95" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="36.33" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="35.96" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="37.87" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="38.22" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="37.23" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="39.88" />
       <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="39.51" />
@@ -96,6 +202,20 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="41.26" />
     </ns1:Series>
     <ns1:Series REF_AREA="ESP">
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="35.83" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="36.68" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="37.29" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="37.26" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="37.73" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="37.96" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="38.6" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="38.89" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="39.84" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="39.79" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="39.96" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="39.97" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="40.16" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="40.2" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="40.75" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="40.61" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="40.84" />
@@ -108,6 +228,19 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="42.06" />
     </ns1:Series>
     <ns1:Series REF_AREA="EST">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="50.21" />
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="49.62" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="48.92" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="46.2" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="45.96" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="46.73" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="45.76" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="46.09" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="46.57" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="47.43" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="47.43" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="47.6" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="47.71" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="47.51" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="47.2" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="46.08" />
@@ -120,6 +253,21 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="43.29" />
     </ns1:Series>
     <ns1:Series REF_AREA="FIN">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="31.72" />
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="32.36" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="33.31" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="33.17" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="33.6" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="34.17" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="34.73" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="34.72" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="34.14" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="34.02" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="34.24" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="33.99" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="33.97" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="33.22" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="33.68" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="33.37" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="33.81" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="34.63" />
@@ -132,6 +280,21 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="36.3" />
     </ns1:Series>
     <ns1:Series REF_AREA="FRA">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="32.25" />
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="31.83" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="32.2" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="32.07" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="32.34" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="31.99" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="31.68" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="32.73" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="31.66" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="31.18" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="28.94" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="28.77" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="28.47" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="28.56" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="32.33" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="32.42" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="32.3" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="32.29" />
@@ -142,11 +305,24 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="34.83" />
     </ns1:Series>
     <ns1:Series REF_AREA="GBR">
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="35.68" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="36.4" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="37.24" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="37.08" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="36.17" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="36.05" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="36.4" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="35.23" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="36.29" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="36.22" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="35.47" />
     </ns1:Series>
     <ns1:Series REF_AREA="GRC">
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="38.94" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="40.59" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="40.9" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="42.55" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="45.73" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="43.33" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="41.95" />
       <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="43.47" />
@@ -157,6 +333,19 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="43.28" />
     </ns1:Series>
     <ns1:Series REF_AREA="HRV">
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="49.32" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="49.24" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="47.23" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="47.49" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="47.74" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="49.13" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="49.18" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="49.56" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="50.06" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="50.3" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="50.41" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="49.93" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="50.23" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="50.63" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="50.61" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="50.85" />
@@ -169,6 +358,21 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="47.36" />
     </ns1:Series>
     <ns1:Series REF_AREA="HUN">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="45.02" />
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="45.0" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="45.65" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="46.32" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="47.43" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="46.68" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="44.48" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="43.47" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="43.07" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="41.67" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="40.94" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="40.16" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="39.34" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="38.58" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="38.23" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="38.98" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="38.26" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="37.27" />
@@ -181,6 +385,17 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="34.14" />
     </ns1:Series>
     <ns1:Series REF_AREA="IRL">
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="32.16" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="32.85" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="33.08" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="34.48" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="35.83" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="36.53" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="35.73" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="37.49" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="37.47" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="35.35" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="34.85" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="34.99" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="36.0" />
       <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="36.54" />
@@ -189,11 +404,35 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="36.83" />
     </ns1:Series>
     <ns1:Series REF_AREA="ISL">
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="39.8" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="39.66" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="42.81" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="41.25" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="40.54" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="39.8" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="39.8" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="43.65" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="40.25" />
       <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="41.54" />
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="46.63" />
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="46.63" />
     </ns1:Series>
     <ns1:Series REF_AREA="ITA">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="33.62" />
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="34.42" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="34.84" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="35.61" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="36.67" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="37.44" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="37.22" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="36.55" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="35.59" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="35.81" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="35.68" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="36.0" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="36.17" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="35.55" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="35.26" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="35.25" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="33.44" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="32.33" />
@@ -206,6 +445,20 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="35.3" />
     </ns1:Series>
     <ns1:Series REF_AREA="JPN">
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="16.12" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="16.72" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="16.95" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="17.31" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="17.48" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="17.73" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="18.18" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="18.28" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="18.8" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="19.14" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="19.34" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="20.04" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="20.12" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="20.04" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="20.65" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="21.21" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="21.55" />
@@ -219,6 +472,20 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="24.7" />
     </ns1:Series>
     <ns1:Series REF_AREA="KOR">
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="16.17" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="16.91" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="16.7" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="17.13" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="17.6" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="17.87" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="20.5" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="21.15" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="21.54" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="22.15" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="22.74" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="22.92" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="22.99" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="23.23" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="23.29" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="24.1" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="24.38" />
@@ -232,6 +499,21 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="28.76" />
     </ns1:Series>
     <ns1:Series REF_AREA="LTU">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="50.29" />
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="53.77" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="53.64" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="53.65" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="53.71" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="53.36" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="53.88" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="54.51" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="54.2" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="54.72" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="53.46" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="54.21" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="54.74" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="53.72" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="51.68" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="52.66" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="53.01" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="50.43" />
@@ -244,6 +526,12 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="49.27" />
     </ns1:Series>
     <ns1:Series REF_AREA="LUX">
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="22.93" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="21.3" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="36.37" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="28.4" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="25.52" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="24.6" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="25.89" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="26.27" />
       <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="27.41" />
@@ -252,6 +540,21 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="29.77" />
     </ns1:Series>
     <ns1:Series REF_AREA="LVA">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="51.16" />
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="54.52" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="54.71" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="54.5" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="54.25" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="51.69" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="50.79" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="54.32" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="56.01" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="53.75" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="50.11" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="53.71" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="54.85" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="52.99" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="53.13" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="53.4" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="54.61" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="55.03" />
@@ -264,11 +567,24 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="52.99" />
     </ns1:Series>
     <ns1:Series REF_AREA="MEX">
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="34.25" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="31.98" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="33.42" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="36.42" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="36.48" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="35.47" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="35.4" />
     </ns1:Series>
     <ns1:Series REF_AREA="NLD">
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="23.29" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="24.03" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="24.79" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="28.12" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="29.72" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="25.48" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="26.29" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="26.02" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="26.28" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="26.19" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="27.17" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="27.37" />
@@ -281,6 +597,16 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="30.34" />
     </ns1:Series>
     <ns1:Series REF_AREA="NOR">
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="33.15" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="34.72" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="37.12" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="37.53" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="37.97" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="38.62" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="38.96" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="38.79" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="39.47" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="39.42" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="39.04" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="38.8" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="39.45" />
@@ -293,6 +619,19 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="40.78" />
     </ns1:Series>
     <ns1:Series REF_AREA="POL">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="43.25" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="43.8" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="43.42" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="42.65" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="42.54" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="42.61" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="42.52" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="41.76" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="41.32" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="40.55" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="40.24" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="39.82" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="39.3" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="39.02" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="39.09" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="39.82" />
@@ -305,6 +644,18 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="37.98" />
     </ns1:Series>
     <ns1:Series REF_AREA="PRT">
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="44.42" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="44.42" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="44.41" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="42.95" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="41.92" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="41.93" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="43.44" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="42.89" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="42.72" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="43.97" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="44.09" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="44.21" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="44.89" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="43.48" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="43.49" />
@@ -318,6 +669,21 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="43.1" />
     </ns1:Series>
     <ns1:Series REF_AREA="ROU">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="45.95" />
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="46.45" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="46.36" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="45.85" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="45.06" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="46.98" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="46.21" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="46.0" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="45.95" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="45.67" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="45.15" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="46.26" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="46.34" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="46.46" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="46.27" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="45.83" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="45.85" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="45.84" />
@@ -330,6 +696,19 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="46.11" />
     </ns1:Series>
     <ns1:Series REF_AREA="SVK">
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="43.28" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="44.44" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="43.44" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="43.34" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="44.01" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="44.66" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="44.27" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="44.19" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="43.74" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="43.59" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="43.08" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="43.2" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="42.97" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="42.58" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="42.36" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="41.79" />
@@ -342,6 +721,21 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="38.72" />
     </ns1:Series>
     <ns1:Series REF_AREA="SVN">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="40.61" />
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="40.25" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="38.84" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="36.83" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="37.4" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="39.02" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="39.41" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="38.72" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="38.11" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="37.76" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="38.15" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="36.49" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="36.17" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="35.91" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="35.87" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="35.29" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="34.51" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="34.08" />
@@ -354,6 +748,13 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="37.08" />
     </ns1:Series>
     <ns1:Series REF_AREA="SWE">
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="36.42" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="36.14" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="34.9" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="35.87" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="35.86" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="37.57" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="36.27" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="36.53" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="35.17" />
       <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="35.73" />
@@ -362,6 +763,21 @@
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="36.31" />
     </ns1:Series>
     <ns1:Series REF_AREA="TUR">
+      <ns1:Obs TIME_PERIOD="2000" OBS_VALUE="32.9" />
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="33.41" />
+      <ns1:Obs TIME_PERIOD="2002" OBS_VALUE="33.94" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="34.2" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="34.62" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="33.67" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="33.71" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="33.92" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="33.85" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="33.53" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="33.07" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="32.95" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="33.51" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="33.72" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="34.5" />
       <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="34.91" />
       <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="36.44" />
       <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="36.75" />
@@ -373,6 +789,31 @@
       <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="36.87" />
       <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="36.95" />
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="36.95" />
+    </ns1:Series>
+    <ns1:Series REF_AREA="ZAF">
+      <ns1:Obs TIME_PERIOD="2001" OBS_VALUE="36.95" />
+      <ns1:Obs TIME_PERIOD="2003" OBS_VALUE="39.13" />
+      <ns1:Obs TIME_PERIOD="2004" OBS_VALUE="38.69" />
+      <ns1:Obs TIME_PERIOD="2005" OBS_VALUE="40.35" />
+      <ns1:Obs TIME_PERIOD="2006" OBS_VALUE="40.18" />
+      <ns1:Obs TIME_PERIOD="2007" OBS_VALUE="40.87" />
+      <ns1:Obs TIME_PERIOD="2008" OBS_VALUE="40.5" />
+      <ns1:Obs TIME_PERIOD="2009" OBS_VALUE="41.28" />
+      <ns1:Obs TIME_PERIOD="2010" OBS_VALUE="41.93" />
+      <ns1:Obs TIME_PERIOD="2011" OBS_VALUE="41.98" />
+      <ns1:Obs TIME_PERIOD="2012" OBS_VALUE="43.67" />
+      <ns1:Obs TIME_PERIOD="2013" OBS_VALUE="43.91" />
+      <ns1:Obs TIME_PERIOD="2014" OBS_VALUE="43.91" />
+      <ns1:Obs TIME_PERIOD="2015" OBS_VALUE="44.43" />
+      <ns1:Obs TIME_PERIOD="2016" OBS_VALUE="45.12" />
+      <ns1:Obs TIME_PERIOD="2017" OBS_VALUE="45.03" />
+      <ns1:Obs TIME_PERIOD="2018" OBS_VALUE="45.85" />
+      <ns1:Obs TIME_PERIOD="2019" OBS_VALUE="47.31" />
+      <ns1:Obs TIME_PERIOD="2020" OBS_VALUE="48.13" />
+      <ns1:Obs TIME_PERIOD="2021" OBS_VALUE="48.92" />
+      <ns1:Obs TIME_PERIOD="2022" OBS_VALUE="49.75" />
+      <ns1:Obs TIME_PERIOD="2023" OBS_VALUE="49.91" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="49.91" />
     </ns1:Series>
   </ns1:DataSet>
 </message:StructureSpecificData>

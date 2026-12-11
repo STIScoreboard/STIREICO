@@ -2,13 +2,17 @@
 <!--NSI Web Service v8.19.8.0-->
 <message:StructureSpecificData xmlns:ss="http://www.sdmx.org/resources/sdmxml/schemas/v3_0/data/structurespecific" xmlns:footer="http://www.sdmx.org/resources/sdmxml/schemas/v3_0/message/footer" xmlns:ns1="urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=OECD.STI.STP:DSD_RDTAX(1.1):compact" xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v3_0/message" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v3_0/common" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace">
   <message:Header>
-    <message:ID>2FCBD760-D6C5-4400-8A5C-3E30BDFD2841</message:ID>
+    <message:ID>3EC1B77B-BD0F-4751-9A7D-0865B1D4D7CB</message:ID>
     <message:Test>false</message:Test>
     <message:Sender id="Disseminate_Final_DMZ" />
     <message:DataSetID>DSD_RDTAX</message:DataSetID>
     <message:DataSetAction>Information</message:DataSetAction>
   </message:Header>
   <ns1:DataSet action="Information">
+    <ns1:Series REF_AREA="ARG">
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="92.15" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="92.15" />
+    </ns1:Series>
     <ns1:Series REF_AREA="AUS">
       <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="87.27" />
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="87.27" />
@@ -40,6 +44,10 @@
     <ns1:Series REF_AREA="CHL">
       <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="87.8" />
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="87.8" />
+    </ns1:Series>
+    <ns1:Series REF_AREA="CHN">
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="97.65" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="97.65" />
     </ns1:Series>
     <ns1:Series REF_AREA="COL">
       <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="86.82" />
@@ -105,6 +113,10 @@
       <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="95.74" />
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="95.74" />
     </ns1:Series>
+    <ns1:Series REF_AREA="IND">
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="95.11" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="95.11" />
+    </ns1:Series>
     <ns1:Series REF_AREA="IRL">
       <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="78.73" />
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="78.73" />
@@ -165,6 +177,10 @@
       <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="89.81" />
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="89.81" />
     </ns1:Series>
+    <ns1:Series REF_AREA="PER">
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="90.61" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="90.61" />
+    </ns1:Series>
     <ns1:Series REF_AREA="POL">
       <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="95.0" />
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="95.0" />
@@ -189,6 +205,10 @@
       <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="85.09" />
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="85.09" />
     </ns1:Series>
+    <ns1:Series REF_AREA="THA">
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="91.41" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="91.41" />
+    </ns1:Series>
     <ns1:Series REF_AREA="TUR">
       <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="94.64" />
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="94.64" />
@@ -196,6 +216,10 @@
     <ns1:Series REF_AREA="USA">
       <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="91.73" />
       <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="91.73" />
+    </ns1:Series>
+    <ns1:Series REF_AREA="ZAF">
+      <ns1:Obs TIME_PERIOD="2024" OBS_VALUE="83.91" />
+      <ns1:Obs TIME_PERIOD="2999" OBS_VALUE="83.91" />
     </ns1:Series>
   </ns1:DataSet>
 </message:StructureSpecificData>
